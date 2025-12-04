@@ -1,0 +1,33 @@
+campus-trade/
+├── pom.xml                   # Maven 项目配置文件，定义依赖
+└── src/
+    └── main/
+        ├── java/
+        │   └── com/
+        │       └── example/
+        │           └── campustrade/
+        │               ├── CampusTradeApplication.java    # Spring Boot 启动类
+        │               ├── common/                        # 通用工具和配置
+        │               │   ├── GlobalExceptionHandler.java  # 全局异常处理器
+        │               │   └── R.java                       # 统一响应结果封装
+        │               ├── config/                        # 配置类 (如安全配置)
+        │               │   └── WebMvcConfig.java          # (暂空)
+        │               ├── controller/                    # 控制层: 处理HTTP请求，调用服务
+        │               │   ├── ProductController.java
+        │               │   └── UserController.java
+        │               ├── dto/                           # 数据传输对象: 用于请求和响应
+        │               │   ├── UserLoginDTO.java
+        │               │   └── UserRegisterDTO.java
+        │               ├── entity/                        # 实体类: 映射数据库表
+        │               │   ├── Product.java
+        │               │   └── User.java
+        │               ├── repository/                    # 数据访问层: 与数据库交互
+        │               │   ├── ProductRepository.java
+        │               │   └── UserRepository.java
+        │               ├── service/                       # 业务逻辑层
+        │               │   ├── ProductService.java
+        │               │   └── UserService.java
+        │               └── util/                          # 工具类
+        │                   └── TokenUtil.java             # Token生成与验证工具
+        └── resources/
+            └── application.properties   # 配置文件 (数据库连接等)
